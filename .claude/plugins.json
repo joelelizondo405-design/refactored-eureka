@@ -1,0 +1,22 @@
+{
+  "marketplace": [
+    {
+      "source": "AlpacaLabsLLC/skills-for-architects",
+      "added": "2026-03-31"
+    }
+  ],
+  "installed": [
+    {
+      "plugin": "01-site-planning",
+      "source": "skills-for-architects",
+      "version": "1.0.0",
+      "skills": [
+        "environmental-analysis",
+        "mobility-analysis",
+        "demographics-analysis",
+        "history"
+      ],
+      "installed": "2026-03-31"
+    }
+  ]
+}
